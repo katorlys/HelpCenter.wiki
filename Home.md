@@ -6,7 +6,7 @@ _Katorly Code Lab is now **Katorly Lab**, with more exciting contents and events
 
 ![](https://cdn.jsdelivr.net/gh/katorly/Gallery001/profile/md.jpg)
 
-## Copyright Info
+## Licenses
 © **Katorly Lab**. All content is copyright protected.
 
 "Katorly Lab", "Katorly Lab for Insiders", "Katorly Code Lab", "Katorly Dev", "katorlys", and their logos and marks are original by [Katorly](https://github.com/katorly). Do not use, copy, modify, or distribute. All rights reserved.
