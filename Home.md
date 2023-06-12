@@ -1,16 +1,8 @@
 # 👋 Welcome
 Start from choosing pages from the sidebar to read, or use the Search Bar.  
 
-_Katorly Code Lab is now **Katorly Lab**, with more exciting contents and events coming!_  
-
-
-![](https://cdn.jsdelivr.net/gh/katorly/Gallery001/profile/md.jpg)
+![Banner](https://cdn.jsdelivr.net/gh/katorly/katorly/assets/KatorlyLabBanner.svg)
 
 ## Licenses
-© **Katorly Lab**. All content is copyright protected.
-
-"Katorly Lab", "Katorly Lab for Insiders", "Katorly Code Lab", "Katorly Dev", "katorlys", and their logos and marks are original by [Katorly](https://github.com/katorly). Do not use, copy, modify, or distribute. All rights reserved.
-
-**All codes from Katorly Lab licensed [GPLv3](https://www.gnu.org/licenses/gpl-3.0.html), contents [CC BY-NC-ND 4.0](http://creativecommons.org/licenses/by-nc-nd/4.0), except where otherwise noted.**
-
-All other trademarks and copyrights are the property of their respective owners.
+We have default licenses for all things in the lab.  
+You may want to [view our licenses](/licenses/License.md) if a project hasn't declared its license. 
